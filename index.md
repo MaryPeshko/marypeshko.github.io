@@ -2,11 +2,15 @@
 
 - I’m interested in birdwatching and finding a job :D
 
-- My contact: maryna.peshko@tutamail.com
-
 - You can find my projects on [GitHub](https://github.com/MaryPeshko).
 
 # BIRDQUIZ LEADERBOARD
+
+## Top-5 birders, please contact me to claim birdy prizes :)
+
+My contact: **maryna.peshko@tutamail.com**
+
+Players earn more points for faster correct answers. The ranking is based on total score, so someone with fewer correct answers can rank higher if they answered faster.
 
 <input id="q" type="search" placeholder="Type your nickname..." style="padding:8px 12px;margin-bottom:12px;width:320px;max-width:100%;" />
 <div id="wrap">Loading...</div>
