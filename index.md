@@ -10,7 +10,7 @@
 
 My contact: **maryna.peshko@tutamail.com**
 
-## Hey, turtle! You're the only one who answered all 12 questions. However, you're not in the top 5 because faster answers earn more points. I wish I could have a special prize for you! ^_^ You're a legend!
+#### **Hey, turtle!** You're the only one who answered all 12 questions. However, you're not in the top 5 because faster answers earn more points. I wish I could have a special prize for you! ^_^ You're a legend!
 
 <input id="q" type="search" placeholder="Type your nickname..." style="padding:8px 12px;margin-bottom:12px;width:320px;max-width:100%;" />
 <div id="wrap">Loading...</div>
