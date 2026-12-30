@@ -10,7 +10,9 @@
 
 My contact: **maryna.peshko@tutamail.com**
 
-Players earn more points for faster correct answers. The ranking is based on total score, so someone with fewer correct answers can rank higher if they answered faster.
+**How scoring works**: Correct answers earn up to 1,000 points, with faster answers earning more. A correct answer submitted within the time limit earns at least 50 points. Incorrect, unanswered, or late answers earn 0 points.
+
+**Why a correct answer might earn no points**: Answers submitted after time runs out may still count as correct in the answer total, but they earn no points. Image questions: 10 seconds. Audio questions: 12 seconds.
 
 <input id="q" type="search" placeholder="Type your nickname..." style="padding:8px 12px;margin-bottom:12px;width:320px;max-width:100%;" />
 <div id="wrap">Loading...</div>
